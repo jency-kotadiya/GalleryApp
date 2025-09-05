@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>901962370909-al70t4f36oqjd8fm1hkm0qcdog32v6el.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.901962370909-al70t4f36oqjd8fm1hkm0qcdog32v6el</string>
+	<key>API_KEY</key>
+	<string>AIzaSyC1pYdBykCWQo_55XzDfZcq83o0UesPaI0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>901962370909</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.galleryapp.GalleryApp</string>
+	<key>PROJECT_ID</key>
+	<string>galleryapp-360f0</string>
+	<key>STORAGE_BUCKET</key>
+	<string>galleryapp-360f0.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:901962370909:ios:25a44b68215aa1dd8b22b4</string>
+</dict>
+</plist>
